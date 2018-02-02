@@ -74,7 +74,17 @@ The second part of the code determines the longest word in the sentence. To do t
 
 longwords.append(s)
 
-Question 3:
+Question 3:This program looks for groups of 3 numbers that sum to zero. To do this while loops were implemented. This allows the program to cycle while change one element at a time. The following is an example of a while loop used:
+
+while x < (length -(numbingroup-1)):
+
+To select the 3 different numbers. The first is selected and held till all possible variations of the second and third number are determined. The second number is held till all possible variations of the third number are selected. Once all three numbers are determined, the numbers are added together. If the sum is equal to zero the set of numbers are saved to a list. 
+
+Question 4: The code determines if a student is attending two classes or is only attending one. To do this an if loop was used with following statement:
+
+if (PythonClassList[i] in WebAppClassList) == True:
+
+If the outcome of the above code is true then the student attends both classes. Therefore, the student's name is saved in a list. If the outcome is false then the student only attends a single class. Therefore, the student's name is saved to a different list. The if loop needs to be implemented twice to make sure if a student only attends the second class then their name will be added to the second list. 
 
 **Explain about the deployment**
 
