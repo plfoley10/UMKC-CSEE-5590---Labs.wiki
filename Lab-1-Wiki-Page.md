@@ -88,7 +88,7 @@ If the outcome of the above code is true then the student attends both classes. 
 
 **Explain about the deployment**
 
-
+Three of the four programs require user inputs. 
 
 **Limitation**
 For Question 1 the special characters is limited to a select few. The characters are $, @, !, or *.If the user does not read the instruction thoroughly this could confuse the user.
