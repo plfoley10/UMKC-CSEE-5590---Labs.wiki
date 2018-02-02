@@ -1,7 +1,12 @@
 **Author:** Patricia Foley
 
-**Objective:** alkdsjfl;asdkj
-**Features:** jfadlskfj;als
+**Objective:** This report 
+
+
+**Features:** The source codes utilizes lists and functions related to lists such as len(), append(), isdigit(), isupper(), split(), etc. In addition if loops and the functions input() and print() were also utilized.
+
+
+
 **Configuration:** 
 Question 1: For any web application login, the user password need to be validated against database rules. For My UMKC web application following are the criteria for valid password:
         a)  The password length should be in range 6-16 characters
@@ -22,9 +27,20 @@ Question 4: Consider the following scenario. You have a list of students who are
 **Input/output (screenshots):**
 
 Question 1:
+
 https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Documentation/Question%201/Question%201%20-%20Password%20Check%20Screenshot%204.JPG
+
 Question 2:
 
+https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Documentation/Question%202/Question%202%20-%20Password%20Check%20Screenshot%203.JPG
+
+Question 3:
+
+https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Documentation/Question%203/Question%203%20-%20Password%20Check%20Screenshot%203.JPG
+
+Question 4:
+
+https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Documentation/Question%204/Question%204%20-%20Password%20Check%20Screenshot%203.JPG
 
 **Explain the implementation including code snippet**
 **Explain about the deployment**
