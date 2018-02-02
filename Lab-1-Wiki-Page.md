@@ -63,3 +63,10 @@ https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Documentatio
 
 
 **Limitation**
+For Question 1 the special characters is limited to a select few. The characters are $, @, !, or *.If the user does not read the instruction thoroughly this could confuse the user.
+
+For Question 2 the program does not check for valid sentence. For example a user can enter all numbers and the program will still work. However, that is not what the program was intended to search for the longest word, the middle word, and reverse the sentence.
+
+For Question 3 the program does not prompt a user to enter numbers. The numbers can be changed but must be changed in the program.
+
+For Question 4 the program prompts the user to enter a name of the student and then asks the user if there are more students. The program will only ask for additional student names if the user enters "yes." If there was a typo the program will not recognize the mistake and will not allow for additional student names to be entered for that particular class. 
