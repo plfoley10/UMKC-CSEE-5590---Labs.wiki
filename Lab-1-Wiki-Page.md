@@ -22,6 +22,9 @@ Question 4: Consider the following scenario. You have a list of students who are
 **Input/output (screenshots):**
 
 Question 1:
+https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Documentation/Question%201/Question%201%20-%20Password%20Check%20Screenshot%204.JPG
+Question 2:
+
 
 **Explain the implementation including code snippet**
 **Explain about the deployment**
