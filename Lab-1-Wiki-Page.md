@@ -8,6 +8,8 @@
 
 
 **Configuration:** 
+
+
 Question 1: Check a password to make sure it meets the following requirements: a length of 6-16 characters, at least one number, at least one character [$@!*], and at least one lowercase letter and one uppercase letter. Loops should be used to solve the problem.
 
 https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Source/Question%201%20-%20Password%20Check.py
