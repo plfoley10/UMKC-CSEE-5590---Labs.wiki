@@ -56,7 +56,7 @@ Question 4:
 
 https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Documentation/Question%204/Question%204%20-%20Password%20Check%20Screenshot%203.JPG
 
-**Explain the implementation including code snippet**
+**Explain the implementation including code snippet:**
 
 Question 1: To be able to check if the password meets all requirements, nested if loops were used. In this program the if the password meets the requirement the statement is "true" which allows the program to continue to the next step. The following is an example of one of the if statements utilized:
 
@@ -86,11 +86,11 @@ if (PythonClassList[i] in WebAppClassList) == True:
 
 If the outcome of the above code is true then the student attends both classes. Therefore, the student's name is saved in a list. If the outcome is false then the student only attends a single class. Therefore, the student's name is saved to a different list. The if loop needs to be implemented twice to make sure if a student only attends the second class then their name will be added to the second list. 
 
-**Explain about the deployment**
+**Explain about the deployment:**
 
 The programs are written in python. To be able to use the programs the user will need to have python 3. After installing the program three of the four programs will require user inputs. 
 
-**Limitation**
+**Limitation:**
 For Question 1 the special characters is limited to a select few. The characters are $, @, !, or *.If the user does not read the instruction thoroughly this could confuse the user.
 
 For Question 2 the program does not check for valid sentence. For example a user can enter all numbers and the program will still work. However, that is not what the program was intended to search for the longest word, the middle word, and reverse the sentence.
