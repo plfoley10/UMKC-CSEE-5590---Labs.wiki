@@ -18,14 +18,6 @@ Question 1: For any web application login, the user password need to be validate
 
 Use loops to write a python program for the above scenario.
 
-def PasswordRequirements ():
-    # This function explains the requirements for the password.
-    print ("Password requirements are the following:",
-           "1)The password length should have a range of 6-16 characters.",
-           "2)Should have at least one number.",
-           "3)Should have one of the follow special characters: $, @, !, or *",
-           "4)Should have one lowercase and one uppercase character", sep="\n")
-
 https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Source/Question%201%20-%20Password%20Check.py
 
 
