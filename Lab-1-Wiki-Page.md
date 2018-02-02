@@ -12,16 +12,15 @@ Question 1: For any web application login, the user password need to be validate
 
 
         a)  The password length should be in range 6-16 characters
-
         b)  Should have atleast one number
-
-        c)  Should have atleast  one special character in [$@!*] 
-
+        c)  Should have atleast  one special character in [$@!*]
         d)  Should have atleast  one lowercase and atleast  one uppercase character
 
 Use loops to write a python program for the above scenario.
 
 Question 2: Write a Python function that accepts a sentence of words from user and display the following:
+
+
         a)  Middle word
         b)  Longest word in the sentence
         c)  Reverse all the words in sentence
