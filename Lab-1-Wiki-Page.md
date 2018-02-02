@@ -8,33 +8,20 @@
 
 
 **Configuration:** 
-Question 1: For any web application login, the user password need to be validated against database rules. For My UMKC web application following are the criteria for valid password:
-
-
-        a)  The password length should be in range 6-16 characters
-        b)  Should have atleast one number
-        c)  Should have atleast  one special character in [$@!*]
-        d)  Should have atleast  one lowercase and atleast  one uppercase character
-
-Use loops to write a python program for the above scenario.
+Question 1: Check a password to make sure it meets the following requirements: a length of 6-16 characters, at least one number, at least one character [$@!*], and at least one lowercase letter and one uppercase letter. Loops should be used to solve the problem.
 
 https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Source/Question%201%20-%20Password%20Check.py
 
 
-Question 2: Write a Python function that accepts a sentence of words from user and display the following:
-
-
-        a)  Middle word
-        b)  Longest word in the sentence
-        c)  Reverse all the words in sentence
+Question 2: Create a function that asks for a user to enter a sentence and then displays the middle word(s), the longest word, and reverse each word in the sentence.
 
 https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Source/Question%202%20-%20Displaying%20Words.py
 
-Question 3: Given a list of n number, write a Python program to find triplets in the list which gives the sum of zero.
+Question 3: Determine which sets of 3 numbers sums to zero if given a list of random numbers. The total of random numbers can vary.
 
 https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Source/Question%203%20-%20Triplet%20Sum%20of%20Zero.py
 
-Question 4: Consider the following scenario. You have a list of students who are attending class “Python” and another list of students who are attending class “Web Application”. Find the list of students who are attending both the classes. Also find the list of students who are not common in both the classes. Print it.
+Question 4: There are two different classes with a list of students in each class. Determine which student(s) are in both classes and which students are not in both classes. Display the result.
 
 https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Source/Question%204%20-%20Class%20List.py
 
