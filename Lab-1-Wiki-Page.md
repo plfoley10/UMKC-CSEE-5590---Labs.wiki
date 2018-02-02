@@ -43,5 +43,9 @@ Question 4:
 https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Documentation/Question%204/Question%204%20-%20Password%20Check%20Screenshot%203.JPG
 
 **Explain the implementation including code snippet**
+
+
 **Explain about the deployment**
+
+
 **Limitation**
