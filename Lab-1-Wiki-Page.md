@@ -91,6 +91,7 @@ If the outcome of the above code is true then the student attends both classes. 
 The programs are written in python. To be able to use the programs the user will need to have python 3. After installing the program three of the four programs will require user inputs. 
 
 **Limitation:**
+
 For Question 1 the special characters is limited to a select few. The characters are $, @, !, or *.If the user does not read the instruction thoroughly this could confuse the user.
 
 For Question 2 the program does not check for valid sentence. For example a user can enter all numbers and the program will still work. However, that is not what the program was intended to search for the longest word, the middle word, and reverse the sentence.
