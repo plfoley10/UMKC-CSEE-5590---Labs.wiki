@@ -58,8 +58,26 @@ https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab1/Documentatio
 
 **Explain the implementation including code snippet**
 
+Question 1: To be able to check if the password meets all requirements, nested if loops were used. In this program the if the password meets the requirement the statement is "true" which allows the program to continue to the next step. The following is an example of one of the if statements utilized:
+
+if CheckForNumber(password) == True:
+
+If the result is false the user is prompted to enter the password again.
+
+Question 2: There are three portions of the program. The first portion determines the number of words in a sentence by using the length function for a list. The following is an example of using the length function:
+
+numberofelements = len(SentenceList)
+
+The number of words is then divided by 2 to determine the middle. After this process an if statement is used to determine what the middle word is. If the sentence has 2 or less word than all words are displayed, if the sentence has an odd number than there is only one middle word, and if the sentence has an even number of words than two words are displayed.
+
+The second part of the code determines the longest word in the sentence. To do this the program finds the length of each individual word. If the word length is longer than the previous word, the list that stores the longest word(s) is updated with the current word. However, if the length is the same then the current word is added to the end of the list. To add the word to the end of the list the follow code was used:
+
+longwords.append(s)
+
+Question 3:
 
 **Explain about the deployment**
+
 
 
 **Limitation**
