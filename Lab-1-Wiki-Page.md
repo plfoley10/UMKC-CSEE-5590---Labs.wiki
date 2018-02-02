@@ -1,6 +1,6 @@
 **Author:** Patricia Foley
 
-**Objective:** This report 
+**Objective:** This report describes the four different solutions. The first solution checks a password to make sure it complies with the requirements, the second solution displays the middle word, the longest word, and reverses a sentence, the third solution takes a list of numbers and determines various 3 numbers that sum to zero, and the final solution determines which students are in the same class and which students are only in one class.
 
 
 **Features:** The source codes utilizes lists and functions related to lists such as len(), append(), isdigit(), isupper(), split(), etc. In addition if loops and the functions input() and print() were also utilized.
