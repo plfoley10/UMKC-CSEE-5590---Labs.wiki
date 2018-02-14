@@ -1,6 +1,6 @@
 Author: Patricia Foley
 
-Objective: This report describes the four different solutions. The first solution checks a password to make sure it complies with the requirements, the second solution displays the middle word, the longest word, and reverses a sentence, the third solution takes a list of numbers and determines various 3 numbers that sum to zero, and the final solution determines which students are in the same class and which students are only in one class.
+Objective: This report describes the solutions to four different problems for lab 2. The first solution prompts the user to enter a minimum and maximum value the user wants to spend on a book and outputs the books available in that range. The second solution prompts the user to select 4 different options when dealing with a contact list that is n contacts long. Based on the user selection determines if the contact is displayed based on name or number, if the contact is edited and either the name, number, or email is changed, and finally if the contact list is closed. The third solution deals with create 5 different classes and demonstrating characteristics of classes. The fourth solution generates a random set of integers 0 to 20 and determines which number(s) has the highest frequency. 
 
 Features: The source codes utilizes lists and functions related to lists such as len(), append(), isdigit(), isupper(), split(), etc. In addition if loops and the functions input() and print() were also utilized.
 
