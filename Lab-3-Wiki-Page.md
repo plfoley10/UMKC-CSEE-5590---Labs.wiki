@@ -68,6 +68,8 @@ Both methods are used for linear modeling. However, logistic regression and line
 
 4.1.3	Full Source Code
 
+https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab%203/Source/Question%201.py
+
 4.2	Question 2
 
 Create a program that demonstrates the differences between the Linear Kernel method and the RBF Kernel method. In addition, discuss how the accuracy of the model can be increased and which Kernel method worked best for the dataset that was used.
@@ -84,6 +86,8 @@ Using the Iris dataset, both the Linear Kernel and RBF Kernel had the same accur
 Another option is to fine tune the parameters. For example, the RBF kernel has a gamma and a C parameter that can be adjusted. The gamma parameter determines the influence of a training set and the C parameter is a balance between misclassification and simplicity of the model.
 
 4.2.3	Full Source Code
+
+https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab%203/Source/Question%202.py
 
 4.3	Question 3
 
@@ -116,6 +120,7 @@ topbigrams = (sorted(finder.nbest(bigram_measures.raw_freq, 5)))
 
 4.3.2	Full Source Code
 
+https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab%203/Source/Question%203.py
 
 4.4	Question 4
 
@@ -151,6 +156,7 @@ When K is high, the boundary line will become smoother and ignore any instances 
 
 4.4.3	Full Source Code
 
+https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab%203/Source/Question%204.py
 
 5.0	Deployment
 
