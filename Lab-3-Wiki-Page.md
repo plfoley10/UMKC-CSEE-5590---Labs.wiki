@@ -1,12 +1,15 @@
 1.0	Objective
 
-For Lab 3 the objective is to understand the following:
+For Lab 3, the objective is to understand the following:
 
 1.1	To understand the differences between Linear Discriminant Analysis and Logistic Regression.
+
 1.2	To understand how to implement Support Vector Machine classifications and to understand the differences between the Linear Kernel model and RBF Kernel model.
+
 1.3	To understand how to use lemmatization, bigrams, and frequency of the bigrams to output a summary of a text file.
-1.4	To understand how the value of k affects the accuracy of the k nearest neighbor algorithm.
- 
+
+1.4	To understand how the value of K affects the accuracy of the K Nearest Neighbor algorithm.
+
 2.0	Features
 
 The following are the features for each question:
@@ -17,11 +20,11 @@ The following are the features for each question:
 
 2.3	Question 3: This program takes a text file and summarizes the file using lemmatization, bigrams, and the frequency of the bigrams.
 
-2.4	Question 4: This program shows how varying the k value in the k nearest neighbor model affects the accuracy.
+2.4	Question 4: This program shows how varying the K value in the K Nearest Neighbor model affects the accuracy.
 
 3.0	Configuration
 
-Pycharm was used for the programing which was installed on Windows 10 64-bit operating system with Intel® Core™ i7-6600U CPU @ 2.60GHz processor. The installed RAM is 16.0 GB.
+Pycharm was used for the programing which was installed on a Windows 10 64-bit operating system with Intel® Core™ i7-6600U CPU @ 2.60GHz processor. The installed RAM is 16.0 GB.
 
 4.0	Input/Output
 
@@ -37,11 +40,11 @@ X = wine.data[:,11:]
 		
 Y = wine.target
 
-Next, cross validation was used in determining the accuracy of the model that was developed. To do this, training data points and test data points from the dataset were selected using train_test_split() function. The random_state was set to zero to ensure the model would not change with each run of the program. The following code demonstrates how the train_test_split() function was used:
+Next, cross validation was used to determine the accuracy of the model that was developed. To do this, training data points and test data points from the dataset were selected using train_test_split() function. The random_state was set to zero to ensure the model would not change with each iteration of the program. The following code demonstrates how the train_test_split() function was used:
 
 Xtrain,Xtest,Ytrain,Ytest=train_test_split(X,Y,test_size=0.2, random_state=0)
 
-Next, the features are rescaled which adjusts the properties of the feature to more closely resemble a standard normal distribution. This allows for each feature to be weighed equally even if the units vary from feature to feature. This is done using the following code:
+Next, the features are rescaled, which adjusts the properties of the feature to more closely resemble a standard normal distribution. This allows for each feature to be weighed equally even if the units vary from feature to feature. This is done using the following code:
 
 Xscale = StandardScaler()
 Xtrain = Xscale.fit_transform(Xtrain)
@@ -52,22 +55,24 @@ The model is then developed to fit the dataset using the training variables:
 clf.fit(Xtrain, Ytrain)
 
 “Clf” changes depending on which analysis is being used either Linear Discriminant Analysis or Logistic Regression Analysis.
-Using this model, the classes can be predicted for the test variables and compared to the actual classes for the variables. When this is done the accuracy of the model is determined.
+
+Using this model, classes can be predicted for the test variables and compared to the actual classes for the test variables. When this is done the accuracy of the model is determined.
+
 
 expected = Ytest
 predicted = clf.predict(Xtest)
 print('The accuracy of the', model,  'method is:',metrics.accuracy_score(expected,predicted))
 
-Lastly, the graphs are developed to show the differences in boundary lines. To do this the following code was used: 
+Lastly, graphs are developed to show the differences in the boundary lines. To do this the following code was used: 
 
 plt.contourf(Xaxis,Yaxis, clf.predict(np.array([Xaxis.ravel(),Yaxis.ravel()]).T).reshape(Xaxis.shape),alpha = 0.75,
 cmap = ListedColormap(('blue','red','green')))
 
-Xaxis and Yaxis are an array of values located on the x-axis and y-axis respectively.
+Xaxis and Yaxis are two (2) arrays of values for the x-axis and y-axis respectively.
 
 4.1.2	Explanation of the differences between Logistic Regression and Linear Discriminant Analysis
 
-Both methods are used for linear modeling. However, logistic regression and linear discriminant analysis are fundamentally different. Logistic regression is not based on a normal distribution and linear discriminant analysis is based on a normal distribution. Another difference is that linear discriminant analysis uses assumptions. One assumption is that the model takes a sample set of n-dimensions and tries to reduce the number of dimensions which helps reduce over-fitting.
+Both methods are used for linear modeling. However, Logistic Regression and Linear Discriminant Analysis are fundamentally different. Logistic Regression looks at the conditional probability of something occurring given a situation. On the other hand, Linear Discriminant Analysis looks at the joint probability. Joint probably is the probably of something occurring at the same time as something else. Another difference is that Logistic Regression is not based on a normal distribution and Linear Discriminant Analysis is based on a normal distribution. Lastly, Linear Discriminant Analysis uses assumptions. One assumption is that the model takes a sample set of n-dimensions and tries to reduce the number of dimensions which can help reduce over-fitting.
 
 4.1.3	Full Source Code
 
