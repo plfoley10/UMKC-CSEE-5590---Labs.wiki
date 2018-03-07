@@ -12,8 +12,11 @@ For Lab 3 the objective is to understand the following:
 The following are the features for each question:
 
 2.1	Question 1: This program compares Linear Discriminant Analysis and Logistic Regression.
+
 2.2	Question 2: This program compares the accuracy for the Linear Kernel model and the RBF Kernel model.
+
 2.3	Question 3: This program takes a text file and summarizes the file using lemmatization, bigrams, and the frequency of the bigrams.
+
 2.4	Question 4: This program shows how varying the k value in the k nearest neighbor model affects the accuracy.
 
 3.0	Configuration
