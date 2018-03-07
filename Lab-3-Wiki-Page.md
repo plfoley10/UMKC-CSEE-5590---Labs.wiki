@@ -171,9 +171,10 @@ The programs are written in python 3 which can be installed from the following l
 
 6.2	For Question 2, for and if loops were used to plot multiple graphs. However, loops slow down the program.
 
-6.3	For Question 3, RegexpTokenizer(r’\w+’) was used instead of the generic word tokenizer. RegexpTokenizer removes all punctuation from a sentence including apostrophes and separates the contraction into two words. Another limitation is that lemmatization was used instead of stemming. Lemmatization is beneficial when trying to summarize an article since it looks at the context of a sentence versus just the word when trying to determine the stem word. However, lemmatization slows the program down compared to stemming.
+6.3	For Question 3, RegexpTokenizer(r’\w+’) was used instead of the generic word tokenizer. RegexpTokenizer removes all punctuation from a sentence including apostrophes and separates the contraction into two words. Another limitation is that lemmatization was used instead of stemming. Lemmatization is beneficial when trying to summarize an article since it looks at the context of a sentence versus just the word when trying to determine the base word. However, lemmatization slows the program down compared to stemming.
 
-6.4	For Question 4, the K range that was selected was based on what was instructed in the lab assignment (0 to 50). However, going to 50 is not necessary to explain the trend between accuracy and k value.
+
+6.4	For Question 4, the K range that was selected was based on what was instructed in the lab assignment (0 to 50). However, going to 50 is not necessary to explain the trend between the accuracy of the model and the K value of the model.
 
 7.0	References
 https://github.com
