@@ -80,12 +80,15 @@ Create a program that demonstrates the differences between the Linear Kernel met
 4.2.1	Approach
 
 The approach for question 2 is the same as question 1 except the following:
+
 1.	The dataset that was selected was the iris dataset.
-2.	Instead of using Linear Discriminant Analysis and Logistic Regression, Linear Kernel and RBF Kernel were used instead.
+
+2.	Instead of using Linear Discriminant Analysis and Logistic Regression, Linear Kernel and RBF Kernel were used.
 
 4.2.2	Increasing Accuracy of Model and Best Suited Model for the Dataset
 
-Using the Iris dataset, both the Linear Kernel and RBF Kernel had the same accuracy. There are a couple methods that can be used to help achieve a higher accuracy. First, feature selection. If a dataset has a high number of features, certain features may have a low impact on determining what the class of an instance is versus other features that have a high impact. Therefore, selecting the features that have a high impact can help with achieving a higher accuracy. In this case, fine tuning the features does not help the accuracy. If all four (4) features are used an accuracy of 100% is achieved.
+Using the Iris dataset, both the Linear Kernel and RBF Kernel had the same accuracy.
+There are a couple methods that can be used to help achieve a higher accuracy. First, feature selection. If a dataset has a high number of features, certain features may have a low impact on determining what the class of an instance is versus other features that have a high impact. Therefore, selecting the features that have a high impact can help with achieving a higher accuracy. In this case, fine tuning the features does not help the accuracy. If all four (4) features are used an accuracy of 100% is achieved.  
 Another option is to fine tune the parameters. For example, the RBF kernel has a gamma and a C parameter that can be adjusted. The gamma parameter determines the influence of a training set and the C parameter is a balance between misclassification and simplicity of the model.
 
 4.2.3	Full Source Code
@@ -98,9 +101,12 @@ Develop a program that takes a text file and summarizes the text using lemmatiza
 
 4.3.1	Approach
 
-The overall picture for question 3 is an introduction to natural language processing and utilizing the techniques to summarize a text file. In this case an article by Natalie Jacewicz about whether or not tea, honey or lemon helped with alleviating the symptoms of a sore throat was used as the text file. Please refer to the link in the reference section for the full article. 
+The overall picture for question 3 is an introduction to Natural Language Processing and utilizing the techniques to summarize a text file. In this case, an article by Natalie Jacewicz about the usefulness of tea, honey or lemon on alleviating the symptoms of a sore throat was used as the text file. The link for the full article can be found in the reference section below.
+
 The steps that were used in this program are the following:
+
 1.	Break down the text file into individual sentences. 
+
 sent = sent_tokenize(File)
 
 2.	Then the text file is broken down into words and all punctuation is removed.
@@ -127,7 +133,7 @@ https://github.com/plfoley10/UMKC-CSEE-5590---Labs/blob/master/Lab%203/Source/Qu
 
 4.4	Question 4
 
-Develop a program that demonstrates how the accuracy is affect when K is varied in the K nearest neighbor algorithm. Explain why the accuracy changes based on K.
+Develop a program that demonstrates how the accuracy is affect when K is varied in the K Nearest Neighbor algorithm. Explain why the accuracy changes based on the value K.
 
 4.4.1	Approach
 
@@ -153,8 +159,8 @@ plt.show()
 
 4.4.2	Explanation on Varying K and the Effects on Accuracy
 
-Whenever a model is developed, the goal of the model is to have minimal error. The error is based on the bias and variance of a model. A high variance model is a model that predicts different classes for an instance depending on the model.  A high bias model is a model that inaccurately predicts the class of multiple instances. Bias is therefore related to accuracy. When a model has low bias, this means the model has high accuracy of predicting the class correctly.
-In this example the bias and variance of the model is affected by changing the value of K. If K is small this means that there are a small number of classes that the instances can be separated into. The boundaries are typically more jagged and causes the overall bias to be low since the model can ignore the overall distribution. Since the overall distribution is ignored the variance is will be high. However, the accuracy of the model will be high since the bias is low.
+Whenever a model is developed, the goal of the model is to have minimal error. The error is based on the bias and variance of a model. A high variance model is a model that predicts different classes for an instance depending on the model.  A high bias model is a model that inaccurately predicts the class of multiple instances. Bias is therefore related to accuracy that is computed using the sklearn library. When a model has low bias, this means the model has high accuracy of predicting the class correctly.
+In this example the bias and variance of the model is affected by changing the value of K. If K is small this means that there are a small number of classes that the instances can be separated into. The boundaries are typically more jagged and causes the overall bias to be low since the model can ignore the overall distribution. Since the overall distribution is ignored the variance will be high. However, the accuracy of the model will be high since the bias is low.
 When K is high, the boundary line will become smoother and ignore any instances that deviates from the norm. This will cause the bias to become high. Thus, causing the accuracy to be low.
 
 4.4.3	Full Source Code
