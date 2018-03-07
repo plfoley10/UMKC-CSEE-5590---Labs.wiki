@@ -177,10 +177,15 @@ The programs are written in python 3 which can be installed from the following l
 6.4	For Question 4, the K range that was selected was based on what was instructed in the lab assignment (0 to 50). However, going to 50 is not necessary to explain the trend between the accuracy of the model and the K value of the model.
 
 7.0	References
+
 https://github.com
+
 scikit-learn.org/stable/
+
 https://www.npr.org/sections/thesalt/2018/02/23/586515159/tea-honey-and-lemon-does-this-classic-trifecta-actually-help-a-sore-throat
+
 https://kevinzakka.github.io/2016/07/13/k-nearest-neighbor/
+
 http://scott.fortmann-roe.com/docs/BiasVariance.html
 
 
