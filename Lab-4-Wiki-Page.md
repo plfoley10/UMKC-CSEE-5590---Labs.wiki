@@ -70,7 +70,15 @@ Next, since TensorBoard is going to be used a writer needs to be created. This w
 		writertb = tf.summary.FileWriter('./graphs/logistic_reg', sess.graph)
 
 
-The next step is to train the model. After the model is trained the writer needs to be closed and the accuracy determined.
+The next step is to train the model. After the model is trained the writer needs to be closed and the accuracy determined. Lastly, to view Tensorboard use the terminal located in Pycharm with the following instructions:
+
+
+	python filename.py
+	tensorboard --logdir="./graphs" --port 6006
+
+
+Once the commands are entered click on the link generated.
+
 
 
 4.1.2	Full Source Code
